@@ -20,7 +20,11 @@ the game moves action each movement/action
 
 ## server-client used to communicate zones
 client asks server for a list of worlds
+
 server sends back the list
+
 client requests a certain world
+
 server responds world with the tmx
+
 client renders world and starts game instance
